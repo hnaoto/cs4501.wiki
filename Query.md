@@ -13,7 +13,7 @@ e.g. .edu document is more preferred than .com document
 * Formula:..... I forget to write it down 
 * score --> 0 for really frequent word
 
-### Google
+### prototype of Google 
 * Rank the most cited document. who cited "your document" also matters 
 * importance of page  ≈ sum of importance of pages linked to the page
 
