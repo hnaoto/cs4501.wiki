@@ -5,11 +5,26 @@
 
 ### Database
 * wait for locks for consistency ..
-shared resource queue single thread 
-cons of locking per column, per row, per field 
+1. shared resource queue single thread 
+2. cons of locking per column, per row, per field 
+3. big updates breaks up to small updates.  not hold several highly contested pieces at same time
 
 
 * indexing(sorted in several different ways)
-read from disk is million times slower 
-small data is faster than bigger data 
-*size 
+1. read from disk is million times slower 
+2. small data is faster than bigger data 
+* size 
+
+
+
+
+### Network
+* drop packets, speed of light, TCP slow start, mobile is slower 
+* get base page --> get images, css
+1.small number of concurrent connections each time 
+2.browser has limited number of connections set up
+* HTTP: TCP connections set up  vs HTTPS: SSL security set up 
+HTTP is easy to set up, less objects(?)
+
+
+### CPU 
