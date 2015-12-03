@@ -24,8 +24,13 @@ e.g. .edu document is more preferred than .com document
 * time on page (negative sign: if user clicks one page and goes back really quick)
 
 
+### Ranking and Recall //I feel confused about this part 
+* recall set
+* score functions happened in the recall time, ahead of query time 
 
 
-
+### Bigrams
+* indexing words together "the white house"
+* prefer the result with the words appear to each other
 
  
