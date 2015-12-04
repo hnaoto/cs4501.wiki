@@ -40,3 +40,10 @@ HTTP is easy to set up, less objects(?)
 * send the unimportant requests to the the local data center, important requests to the master data center 
 * content-distribution network: they don't save HTML, but other static stuff only copy the really popular stuff
 * cached the unsaved content for the certain amount of time 
+
+### How the cache data get updated 
+* new image is created, not update the old one, it is still there, change the HTML page reference. 
+* purge the old data in cache some time later
+
+
+
