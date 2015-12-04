@@ -33,4 +33,18 @@ e.g. .edu document is more preferred than .com document
 * indexing words together "the white house"
 * prefer the result with the words appear to each other
 
- 
+
+### How to make judgement 
+* linear combination of the scores 
+* human pick the best result from thousands queries 
+* find the score function that could return the "best" queries 
+* problem: sample size is really small
+
+###
+* problem: some link get clicked by chance 
+* solution: doing audition 
+* rewards for link show up and get clicked on; punishment for link not get clicked on 
+* problem: whether people click the best link among all the results? or they just pick the appealing one?  
+* punish less for those lower in the page
+
+### Machine Learning Model 
