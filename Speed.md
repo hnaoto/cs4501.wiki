@@ -29,6 +29,9 @@ HTTP is easy to set up, less objects(?)
 
 ### CPU 
 
+***
+
+--------------------------------------------
 
 ### Solution(how to make pages load faster)
 * image size
@@ -44,6 +47,6 @@ HTTP is easy to set up, less objects(?)
 ### How the cache data get updated 
 * new image is created, not update the old one, it is still there, change the HTML page reference. 
 * purge the old data in cache some time later
-
-
-
+* let the cache lived for a short amount of time 
+* validation: when DB is changed, shut down the cache ( delete the file in cache has been changed)
+* backwards of cache: once the machine is reboot, cache is gone
