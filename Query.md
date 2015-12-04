@@ -48,3 +48,7 @@ e.g. .edu document is more preferred than .com document
 * punish less for those lower in the page
 
 ### Machine Learning Model 
+* someone clicks the link with same query, same link is presented 
+* put different users in the different buckets 
+* e.g.  people don't click domino when they search "domino", they click "domino hours" instead. The result of "domino hours" substitute "domino" later
+* spell correction  
