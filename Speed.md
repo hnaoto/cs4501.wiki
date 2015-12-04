@@ -28,3 +28,15 @@ HTTP is easy to set up, less objects(?)
 
 
 ### CPU 
+
+
+### Solution(how to make pages load faster)
+* image size
+* lazy loading (only loads the thing is visible) 
+* Design for speed (UI)
+* HTTPs generally used everywhere for good practice, only used in pages have form 
+* gzip (the content sent to browser has been zipped)
+* future: HTTP 2.0
+* send the unimportant requests to the the local data center, important requests to the master data center 
+* content-distribution network: they don't save HTML, but other static stuff only copy the really popular stuff
+* cached the unsaved content for the certain amount of time 
